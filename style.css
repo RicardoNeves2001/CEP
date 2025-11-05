@@ -1,0 +1,32 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #f9f9f9;
+  padding: 20px 40px;
+}
+.busca-container {
+  margin-bottom: 20px;
+}
+input {
+  padding: 8px;
+  font-size: 16px;
+}
+button {
+  padding: 8px 15px;
+  background: #007acc;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.cep-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.cep-card {
+  background: #eef6fb;
+  padding: 15px;
+  border-radius: 6px;
+  flex: 1 1 250px;
+}
+    
